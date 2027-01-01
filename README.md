@@ -1,5 +1,7 @@
 # Actix Web Auto Docs with Utoipa & Swagger-UI
 
+> **Archived:** This repository is archived because I do not expect any changes. It stays available only for historical reasons because articles link to it.
+
 For more information, please read the [blog post](https://blog.subcom.tech/actix-web-auto-docs-with-utoipa/).
 
 ## Running
